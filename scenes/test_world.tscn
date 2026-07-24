@@ -54,6 +54,9 @@
 [ext_resource type="ArrayMesh" uid="uid://c8rh6nhx5eifo" path="res://mesh/camp/Tent_03.res" id="51_gglvv"]
 [ext_resource type="ArrayMesh" uid="uid://b8h84331tebiq" path="res://mesh/camp/Fire_02.res" id="52_ujqk2"]
 [ext_resource type="Script" uid="uid://c5j7pe8dv7aux" path="res://scripts/fire_flicker.gd" id="53_dtuvd"]
+[ext_resource type="ArrayMesh" uid="uid://qgvq2u5hlq24" path="res://mesh/archer_alethi.obj" id="55_wfpdy"]
+[ext_resource type="ArrayMesh" uid="uid://cbrao3fsdkije" path="res://mesh/melee_alethi2.obj" id="56_tv884"]
+[ext_resource type="ArrayMesh" uid="uid://c8r3ym5dhggdt" path="res://mesh/melee_alethi.obj" id="57_qhy6w"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_e42y0"]
 shader = ExtResource("15_x05cw")
@@ -136,6 +139,24 @@ albedo_color = Color(0.54, 0.54, 0.54, 1)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y5f5u"]
 albedo_color = Color(0.54, 0.54, 0.54, 1)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r83v3"]
+albedo_color = Color(0.6, 0.18200001, 0.14400001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tv884"]
+albedo_color = Color(0.6, 0.18200001, 0.14400001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wfpdy"]
+albedo_color = Color(0.6, 0.18200001, 0.14400001, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jny5o"]
+albedo_color = Color(0.21059999, 0.55025995, 0.81, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fo4br"]
+albedo_color = Color(0.21059999, 0.55025995, 0.81, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2swf6"]
+albedo_color = Color(0.21059999, 0.55025995, 0.81, 1)
+
 [node name="World" type="Node3D" unique_id=373944904]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1757976964]
@@ -165,7 +186,7 @@ mesh = SubResource("PlaneMesh_r83v3")
 surface_material_override/0 = SubResource("ShaderMaterial_amxg5")
 
 [node name="Main" type="Camera3D" parent="." unique_id=896859482]
-transform = Transform3D(0.5262109, -0.38544914, 0.75797826, 0, 0.8913678, 0.45328078, -0.8503541, -0.2385213, 0.46904746, 10.071045, 18.799255, 21.695526)
+transform = Transform3D(0.98628485, -0.084895715, 0.1415448, 0, 0.85757625, 0.5143569, -0.16505215, -0.5073024, 0.84581447, 6.23114, 29.076904, 32.835938)
 attributes = SubResource("CameraAttributesPractical_8hcw6")
 compositor = SubResource("Compositor_amd46")
 current = true
@@ -1876,3 +1897,125 @@ light_size = 1.0
 omni_range = 31.105349
 script = ExtResource("53_dtuvd")
 flicker_speed = 1.0
+
+[node name="ArcherAttacker" type="MeshInstance3D" parent="." unique_id=742587655]
+transform = Transform3D(-0.037748605, 0, -0.09260153, 0, 0.099999994, 0, 0.09260153, 0, -0.037748605, 14.100161, 33.864986, -44.37857)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker8" type="MeshInstance3D" parent="." unique_id=924136924]
+transform = Transform3D(0.0070576295, 0, -0.09975064, 0, 0.09999999, 0, 0.09975064, 0, 0.0070576295, 3.6310062, 23.506584, -40.991932)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker7" type="MeshInstance3D" parent="." unique_id=1774222360]
+transform = Transform3D(0.023253694, -0.0017953706, -0.09724218, -0.06207199, 0.076698735, -0.016259473, 0.074875444, 0.06414108, 0.016720874, 21.820473, 33.30673, -50.43329)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker5" type="MeshInstance3D" parent="." unique_id=2944590]
+transform = Transform3D(-0.036689926, 0, -0.093026064, 0, 0.09999999, 0, 0.093026064, 0, -0.036689926, 28.362026, 28.70042, -43.299675)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker6" type="MeshInstance3D" parent="." unique_id=597755463]
+transform = Transform3D(-0.032294966, 0, -0.094641626, 0, 0.09999998, 0, 0.094641626, 0, -0.032294966, 31.227802, 29.113945, -41.786335)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker2" type="MeshInstance3D" parent="." unique_id=818695347]
+transform = Transform3D(0.033887096, 0, -0.09408328, 0, 0.09999998, 0, 0.09408328, 0, 0.033887096, -3.409218, 33.864986, -41.548897)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker9" type="MeshInstance3D" parent="." unique_id=1113843617]
+transform = Transform3D(0.033887096, 0, -0.09408328, 0, 0.09999998, 0, 0.09408328, 0, 0.033887096, -13.449326, 33.291855, -46.730865)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker10" type="MeshInstance3D" parent="." unique_id=930943297]
+transform = Transform3D(0.045950312, 0, -0.088817604, 0, 0.09999998, 0, 0.088817604, 0, 0.045950312, -17.969955, 32.41274, -47.85219)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker11" type="MeshInstance3D" parent="." unique_id=1803192425]
+transform = Transform3D(0.059234455, 0, -0.08056847, 0, 0.099999964, 0, 0.08056847, 0, 0.059234455, -20.199821, 28.628788, -36.90382)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker13" type="MeshInstance3D" parent="." unique_id=163260140]
+transform = Transform3D(0.042261593, 0, -0.090630874, 0, 0.099999964, 0, 0.090630874, 0, 0.042261593, -23.3892, 28.317602, -36.214104)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker12" type="MeshInstance3D" parent="." unique_id=565253804]
+transform = Transform3D(0.0785227, 0, -0.0619208, 0, 0.099999964, 0, 0.0619208, 0, 0.0785227, -29.62231, 26.755964, -41.588245)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker4" type="MeshInstance3D" parent="." unique_id=1315915063]
+transform = Transform3D(0.013432823, 0, -0.09909369, 0, 0.09999998, 0, 0.09909369, 0, 0.013432823, 2.6294525, 41.491142, -56.127663)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="ArcherAttacker3" type="MeshInstance3D" parent="." unique_id=893677914]
+transform = Transform3D(0.06236376, -0.012397021, -0.0771821, -0.01091603, 0.096385986, -0.024301803, 0.07740546, 0.023580724, 0.05875667, -4.354578, 32.608273, -39.215076)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_r83v3")
+
+[node name="MeleeAttacker2" type="MeshInstance3D" parent="." unique_id=1024497758]
+transform = Transform3D(-0.07900923, 0, 0.061298825, 0, 0.1, 0, -0.061298825, 0, -0.07900923, 13.588581, 3.5750003, 18.579676)
+mesh = ExtResource("57_qhy6w")
+surface_material_override/0 = SubResource("StandardMaterial3D_tv884")
+
+[node name="MeleeAttacker" type="MeshInstance3D" parent="." unique_id=1022516539]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 9.38291, 3.335, 14.66802)
+mesh = ExtResource("56_tv884")
+surface_material_override/0 = SubResource("StandardMaterial3D_wfpdy")
+
+[node name="KolinsTroops" type="Node3D" parent="." unique_id=1756756127]
+
+[node name="ArcherAlethi" type="MeshInstance3D" parent="KolinsTroops" unique_id=1564693613]
+transform = Transform3D(-0.037748605, 0, -0.09260153, 0, 0.099999994, 0, 0.09260153, 0, -0.037748605, 24.352812, 3.0611782, 13.66798)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_jny5o")
+
+[node name="ArcherAlethi2" type="MeshInstance3D" parent="KolinsTroops" unique_id=625746035]
+transform = Transform3D(0.03811186, 0, 0.092452615, 0, 0.1, 0, -0.092452615, 0, 0.03811186, -18.104036, 3.0611782, 19.622108)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_jny5o")
+
+[node name="ArcherAlethi3" type="MeshInstance3D" parent="KolinsTroops" unique_id=1597553426]
+transform = Transform3D(-0.074276276, 0, -0.06695547, 0, 0.1, 0, 0.06695547, 0, -0.074276276, -12.475521, 3.0611782, -4.927721)
+mesh = ExtResource("55_wfpdy")
+surface_material_override/0 = SubResource("StandardMaterial3D_jny5o")
+
+[node name="MeleeAlethi2" type="MeshInstance3D" parent="KolinsTroops" unique_id=986488629]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -20.830502, 3.335, 14.66802)
+mesh = ExtResource("56_tv884")
+surface_material_override/0 = SubResource("StandardMaterial3D_fo4br")
+
+[node name="MeleeAlethi3" type="MeshInstance3D" parent="KolinsTroops" unique_id=1456145249]
+transform = Transform3D(0.047955617, 0, -0.08775112, 0, 0.1, 0, 0.08775112, 0, 0.047955617, 0.914155, 3.335, 21.265287)
+mesh = ExtResource("56_tv884")
+surface_material_override/0 = SubResource("StandardMaterial3D_fo4br")
+
+[node name="MeleeAlethi4" type="MeshInstance3D" parent="KolinsTroops" unique_id=1668792670]
+transform = Transform3D(0.08458252, 0, 0.05334602, 0, 0.1, 0, -0.05334602, 0, 0.08458252, 7.005, 3.335, -5.358542)
+mesh = ExtResource("56_tv884")
+surface_material_override/0 = SubResource("StandardMaterial3D_fo4br")
+
+[node name="MeleeAlethi" type="MeshInstance3D" parent="KolinsTroops" unique_id=1978919143]
+transform = Transform3D(-0.0007745948, 0, -0.09999701, 0, 0.1, 0, 0.09999701, 0, -0.0007745948, 23.96529, 3.575, 5.069)
+mesh = ExtResource("57_qhy6w")
+surface_material_override/0 = SubResource("StandardMaterial3D_2swf6")
+
+[node name="MeleeAlethi5" type="MeshInstance3D" parent="KolinsTroops" unique_id=711731983]
+transform = Transform3D(-0.07900922, 0, 0.06129882, 0, 0.1, 0, -0.06129882, 0, -0.07900922, 18.227806, 3.575, 22.336582)
+mesh = ExtResource("57_qhy6w")
+surface_material_override/0 = SubResource("StandardMaterial3D_2swf6")
+
+[node name="MeleeAlethi6" type="MeshInstance3D" parent="KolinsTroops" unique_id=1486111765]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 11.36, 3.575, -6.0790334)
+mesh = ExtResource("57_qhy6w")
+surface_material_override/0 = SubResource("StandardMaterial3D_2swf6")
