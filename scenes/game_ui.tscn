@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://c0mp5gameui01"]
+
+[ext_resource type="Script" uid="uid://c23pagkfxad74" path="res://scripts/game_ui.gd" id="1_ui"]
+
+[node name="GameUI" type="CanvasLayer" unique_id=1866329000]
+script = ExtResource("1_ui")
+
+[node name="Root" type="Control" parent="." unique_id=1260494563]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 13.0
+offset_top = 13.0
+offset_right = 13.0
+offset_bottom = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Lobby" type="PanelContainer" parent="Root" unique_id=151068704]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 300.0
+offset_bottom = 200.0
+
+[node name="VBox" type="VBoxContainer" parent="Root/Lobby" unique_id=738537819]
+layout_mode = 2
+
+[node name="HostButton" type="Button" parent="Root/Lobby/VBox" unique_id=767549565]
+layout_mode = 2
+text = "Host"
+
+[node name="JoinRow" type="HBoxContainer" parent="Root/Lobby/VBox" unique_id=1118111691]
+layout_mode = 2
+
+[node name="IpEdit" type="LineEdit" parent="Root/Lobby/VBox/JoinRow" unique_id=2013382323]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "127.0.0.1"
+placeholder_text = "Host IP"
+
+[node name="JoinButton" type="Button" parent="Root/Lobby/VBox/JoinRow" unique_id=1863132564]
+layout_mode = 2
+text = "Join"
+
+[node name="StatusLabel" type="Label" parent="Root/Lobby/VBox" unique_id=1337431173]
+layout_mode = 2
+text = "Not connected"
+
+[node name="PlayersLabel" type="Label" parent="Root/Lobby/VBox" unique_id=1411455839]
+layout_mode = 2
+text = "Players: 0 / 6"
+
+[node name="ChooseImageButton" type="Button" parent="Root" unique_id=183038974]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 212.0
+offset_right = 300.0
+offset_bottom = 248.0
+text = "Choose Image to Present"
+
+[node name="DismissImageButton" type="Button" parent="Root" unique_id=1844677911]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 256.0
+offset_right = 300.0
+offset_bottom = 292.0
+text = "Dismiss Image"
+
+[node name="Hand" type="Control" parent="Root" unique_id=1964166517]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Presenter" type="Panel" parent="Root" unique_id=274636021]
+layout_mode = 0
+offset_right = 420.0
+offset_bottom = 560.0
+mouse_filter = 2
+
+[node name="Image" type="ColorRect" parent="Root/Presenter" unique_id=1874971840]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

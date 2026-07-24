@@ -1,0 +1,1858 @@
+[gd_scene format=3 uid="uid://ifv5fy1kd41a"]
+
+[ext_resource type="Shader" uid="uid://d0ecqyuau1n2m" path="res://shaders/ground.gdshader" id="1_dvny0"]
+[ext_resource type="Texture2D" uid="uid://ca7fbxj11t4oy" path="res://textures/dry_soil/dry_soil_albedo.png" id="2_xwrkq"]
+[ext_resource type="Texture2D" uid="uid://dtqsektxouhed" path="res://textures/dry_soil/dry_soil_ao.png" id="3_nrstc"]
+[ext_resource type="Texture2D" uid="uid://cku5cu2m5ohje" path="res://textures/dry_soil/dry_soil_height.png" id="4_7448y"]
+[ext_resource type="Texture2D" uid="uid://bw1y1ol26wrax" path="res://textures/dry_soil/dry_soil_normal.png" id="5_ar7ra"]
+[ext_resource type="Texture2D" uid="uid://clma7e0ut7o2q" path="res://textures/dry_soil/dry_soil_roughness.png" id="6_ixgyf"]
+[ext_resource type="ArrayMesh" uid="uid://ciwras6dt48yi" path="res://mesh/rocks/rock7/SM_Rock_7.res" id="7_dv75v"]
+[ext_resource type="Script" uid="uid://cex0gue3eefrk" path="res://scripts/orbit_camera.gd" id="8_bn472"]
+[ext_resource type="ArrayMesh" uid="uid://c1q82nd1djm0h" path="res://mesh/rocks/rock6/SM_Rock_6.res" id="8_x05cw"]
+[ext_resource type="ArrayMesh" uid="uid://botktlvkhkvwk" path="res://mesh/rocks/rocks8/SM_Rock_8.res" id="9_bn472"]
+[ext_resource type="ArrayMesh" uid="uid://ih1xqtd2vw6m" path="res://mesh/rocks/rock5/SM_Rock_5.res" id="10_3xk6l"]
+[ext_resource type="ArrayMesh" uid="uid://be88i0k6ij6xq" path="res://mesh/rocks/rock4/SM_Rock_4.res" id="11_ko4od"]
+[ext_resource type="ArrayMesh" uid="uid://cp17v7khyv0ne" path="res://mesh/rocks/rock3/SM_Rock_3.res" id="12_y60ib"]
+[ext_resource type="ArrayMesh" uid="uid://cxw3evglbc8f8" path="res://mesh/rocks/rock2/SM_Rock_2.res" id="13_xp3in"]
+[ext_resource type="ArrayMesh" uid="uid://dded00ahcpen3" path="res://mesh/rocks/rock1/SM_Rock_1.res" id="14_lltfd"]
+[ext_resource type="Shader" uid="uid://cofbqt7or7ekc" path="res://shaders/vignette.gdshader" id="15_x05cw"]
+[ext_resource type="ArrayMesh" uid="uid://d035s8plmusx1" path="res://mesh/Chull.obj" id="17_3xk6l"]
+[ext_resource type="ArrayMesh" uid="uid://b34p22trwpwnn" path="res://mesh/Chull2.obj" id="18_ko4od"]
+[ext_resource type="ArrayMesh" uid="uid://dy2rt1e7rckot" path="res://mesh/camp/Tent_04.res" id="19_xp3in"]
+[ext_resource type="ArrayMesh" uid="uid://cxdgkh63ussu6" path="res://mesh/camp/Chest_01.res" id="20_lltfd"]
+[ext_resource type="ArrayMesh" uid="uid://d28g41q18n033" path="res://mesh/camp/Flooring_01.res" id="21_abhao"]
+[ext_resource type="ArrayMesh" uid="uid://ihkn6n1vajpq" path="res://mesh/camp/BigCart.res" id="22_aoxts"]
+[ext_resource type="ArrayMesh" uid="uid://c3m0tmrctt7vb" path="res://mesh/camp/Box_01.res" id="23_88f7f"]
+[ext_resource type="ArrayMesh" uid="uid://cqoxi0fdt6fqg" path="res://mesh/camp/Props_01.res" id="23_vi1nc"]
+[ext_resource type="ArrayMesh" uid="uid://ckmg3yj55mw8f" path="res://mesh/camp/Box_02.res" id="24_r3nqf"]
+[ext_resource type="ArrayMesh" uid="uid://bdxxonhjd7dkx" path="res://mesh/camp/Box_03.res" id="25_ibygg"]
+[ext_resource type="ArrayMesh" uid="uid://b7yr6sp0nt2cp" path="res://mesh/camp/Box_cap.res" id="26_03cxp"]
+[ext_resource type="ArrayMesh" uid="uid://8pk8qyneo7le" path="res://mesh/camp/Pouch_01.res" id="27_jo34v"]
+[ext_resource type="ArrayMesh" uid="uid://n2k2n8sbw32u" path="res://mesh/camp/Chest_02.res" id="28_v08nl"]
+[ext_resource type="ArrayMesh" uid="uid://c7u2ljk18dx5y" path="res://mesh/camp/Barrel_01.res" id="29_6rfhi"]
+[ext_resource type="ArrayMesh" uid="uid://db7hw1deyc7kq" path="res://mesh/camp/Tent_01.res" id="30_03cxp"]
+[ext_resource type="ArrayMesh" uid="uid://dwv8xyv747q38" path="res://mesh/camp/Tent_02.res" id="31_jo34v"]
+[ext_resource type="ArrayMesh" uid="uid://b52m8dblf3vup" path="res://mesh/camp/Fire_01.res" id="32_v08nl"]
+[ext_resource type="ArrayMesh" uid="uid://b2p0f8c38gkge" path="res://mesh/camp/Broken_Barrel_01.res" id="33_6rfhi"]
+[ext_resource type="ArrayMesh" uid="uid://bfbau8ql8sqdr" path="res://mesh/camp/Pillar_01.res" id="34_jltle"]
+[ext_resource type="ArrayMesh" uid="uid://2xx514pdu64l" path="res://mesh/camp/Floor_01.res" id="35_v08nl"]
+[ext_resource type="ArrayMesh" uid="uid://cg6dmbyqsm8yc" path="res://mesh/camp/Torus_01.res" id="36_6rfhi"]
+[ext_resource type="ArrayMesh" uid="uid://dn1xgrrr3dvxf" path="res://mesh/camp/Bottle_01.res" id="37_jwcru"]
+[ext_resource type="ArrayMesh" uid="uid://c1dood46644g2" path="res://mesh/camp/Bottle_02.res" id="38_ppmsx"]
+[ext_resource type="ArrayMesh" uid="uid://c3p1ik6bp0kao" path="res://mesh/camp/Bottle_03.res" id="39_6y355"]
+[ext_resource type="ArrayMesh" uid="uid://h1d8010ae71q" path="res://mesh/camp/Sword_15.res" id="40_8tsav"]
+[ext_resource type="ArrayMesh" uid="uid://bjtf6hp67vasj" path="res://mesh/camp/Sword_14.res" id="41_5w867"]
+[ext_resource type="ArrayMesh" uid="uid://bt8udsn156xn5" path="res://mesh/camp/Sword_13.res" id="42_723gd"]
+[ext_resource type="ArrayMesh" uid="uid://gla22sw1odw8" path="res://mesh/camp/Sword_10.res" id="43_3d6ex"]
+[ext_resource type="ArrayMesh" uid="uid://b5ot2a86kou48" path="res://mesh/camp/Sword_11.res" id="44_6o3py"]
+[ext_resource type="ArrayMesh" uid="uid://db22mmtbylcvv" path="res://mesh/camp/Shield_02.res" id="45_vi1nc"]
+[ext_resource type="ArrayMesh" uid="uid://m0qwjpfatcnk" path="res://mesh/camp/Cart.res" id="46_723gd"]
+[ext_resource type="ArrayMesh" uid="uid://c3ai6lmii3uhm" path="res://mesh/camp/Plate_01.res" id="47_3d6ex"]
+[ext_resource type="ArrayMesh" uid="uid://bbwongt2sjm7v" path="res://mesh/camp/Props_04.res" id="49_gglvv"]
+[ext_resource type="ArrayMesh" uid="uid://dulk0pk6ss5ia" path="res://mesh/camp/Props_03.res" id="50_ujqk2"]
+[ext_resource type="ArrayMesh" uid="uid://c8rh6nhx5eifo" path="res://mesh/camp/Tent_03.res" id="51_gglvv"]
+[ext_resource type="ArrayMesh" uid="uid://b8h84331tebiq" path="res://mesh/camp/Fire_02.res" id="52_ujqk2"]
+[ext_resource type="Script" uid="uid://c5j7pe8dv7aux" path="res://scripts/fire_flicker.gd" id="53_dtuvd"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e42y0"]
+shader = ExtResource("15_x05cw")
+shader_parameter/vignette_color = Color(0, 0, 0, 1)
+shader_parameter/intensity = 1.0
+shader_parameter/radius = 0.4690000222775
+shader_parameter/softness = 0.66800003103148
+shader_parameter/aspect = 0.610000028975
+
+[sub_resource type="Environment" id="Environment_r83v3"]
+background_mode = 1
+background_color = Color(0.6052743, 0.6052743, 0.6052743, 1)
+tonemap_agx_white = 16.5
+tonemap_agx_contrast = 1.65
+ssao_radius = 4.65
+ssao_intensity = 10.3
+ssao_power = 0.039417043
+ssao_detail = 2.29
+glow_enabled = true
+glow_normalized = true
+glow_intensity = 6.96
+glow_strength = 0.69
+fog_enabled = true
+fog_light_color = Color(0.088926606, 0.13613254, 0.2226719, 1)
+fog_density = 0.02
+adjustment_enabled = true
+adjustment_contrast = 1.2
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_r83v3"]
+size = Vector2(700, 100)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_amxg5"]
+render_priority = 0
+shader = ExtResource("1_dvny0")
+shader_parameter/albedo_tex = ExtResource("2_xwrkq")
+shader_parameter/normal_tex = ExtResource("5_ar7ra")
+shader_parameter/roughness_tex = ExtResource("6_ixgyf")
+shader_parameter/ao_tex = ExtResource("3_nrstc")
+shader_parameter/height_tex = ExtResource("4_7448y")
+shader_parameter/uv_scale = Vector2(0.02, 0.02)
+shader_parameter/roughness_factor = 2.0
+shader_parameter/normal_strength = 2.0
+shader_parameter/ao_strength = 1.0
+shader_parameter/height_scale = 0.03
+shader_parameter/parallax_min_steps = 8
+shader_parameter/parallax_max_steps = 32
+shader_parameter/break_tiling = true
+shader_parameter/macro_variation = 0.15
+shader_parameter/macro_scale = 3.0
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_8hcw6"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 75.0
+dof_blur_far_transition = 10.0
+dof_blur_near_enabled = true
+dof_blur_near_distance = 20.0
+dof_blur_near_transition = 5.0
+dof_blur_amount = 0.09
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ko4od"]
+albedo_color = Color(0.54, 0.54, 0.54, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y5f5u"]
+albedo_color = Color(0.54, 0.54, 0.54, 1)
+
+[node name="World" type="Node3D" unique_id=373944904]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1757976964]
+follow_viewport_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=260814619]
+material = SubResource("ShaderMaterial_e42y0")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=258201672]
+environment = SubResource("Environment_r83v3")
+
+[node name="DirLight" type="DirectionalLight3D" parent="." unique_id=862300522]
+transform = Transform3D(1, 0, 0, 0, 0.7775353, 0.6288394, 0, -0.6288394, 0.7775353, 0, 4.318304, 4.8390126)
+light_color = Color(0.52799624, 0.5960297, 1, 1)
+shadow_enabled = true
+
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=1145223889]
+transform = Transform3D(0.9999903, -0.004165287, 0.0014095745, 0.0041666734, 0.9999908, -0.000978015, -0.001405474, 0.0009838985, 0.9999985, -1.0020752, 3.5803514, 4.65746)
+mesh = SubResource("PlaneMesh_r83v3")
+surface_material_override/0 = SubResource("ShaderMaterial_amxg5")
+
+[node name="Main" type="Camera3D" parent="." unique_id=896859482]
+transform = Transform3D(-0.52248126, 0.37984377, -0.76336884, 0, 0.895289, 0.44548577, 0.85265076, 0.23275797, -0.46777174, -15.672558, 20.985327, 1.1297736)
+attributes = SubResource("CameraAttributesPractical_8hcw6")
+current = true
+script = ExtResource("8_bn472")
+
+[node name="left_cliff" type="Node3D" parent="." unique_id=334931112]
+
+[node name="Node3D" type="Node3D" parent="left_cliff" unique_id=524782836]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1507732702]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 2.5371723, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1557796064]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1317430663]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=935709023]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1519839595]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1278684397]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1581973161]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1126195843]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D" unique_id=1422224297]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D2" type="Node3D" parent="left_cliff" unique_id=1905456352]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 133.99947, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=1642127089]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=805795901]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=183968246]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=107073830]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=369515254]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=634820271]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=488736210]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=813200149]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=606403688]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D2" unique_id=1542642368]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D9" type="Node3D" parent="left_cliff" unique_id=851697858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -71, 18.463573, -43)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=95643641]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=311179157]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=1702234610]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=1815871733]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=1912227608]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=902746777]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=1684617305]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=1716886100]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D9" unique_id=1172662664]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D10" type="Node3D" parent="left_cliff" unique_id=1814621303]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 62.999466, 18.463573, -128.83255)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=268610014]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=1251423852]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=666566048]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=1205301733]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=590900067]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=1516494881]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=1394255816]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=841122295]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=1112413185]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D10" unique_id=983804634]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D5" type="Node3D" parent="left_cliff" unique_id=945047308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -167.1886, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=1881211302]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=2091180328]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=1774875869]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=994694816]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=7660625]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=1885884945]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=659052188]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=258115872]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D5" unique_id=73515143]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D6" type="Node3D" parent="left_cliff" unique_id=1378513101]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, -33.189133, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=394467381]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=1974556983]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=2145959240]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=157532880]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=210324414]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=1838939902]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=2654973]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=693659672]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=868445789]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D6" unique_id=762629551]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D7" type="Node3D" parent="left_cliff" unique_id=1980298625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -318.80426, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=795116017]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=911662909]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=742233690]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=1855899058]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=2023642358]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=933641546]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=366425967]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=462808451]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D7" unique_id=1604045346]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D8" type="Node3D" parent="left_cliff" unique_id=102306077]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, -184.80478, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=1267201038]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=1211276609]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=216338830]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=477778516]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=1157042429]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=336479605]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=1609794926]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=526110588]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=947458403]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D8" unique_id=1150585113]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D3" type="Node3D" parent="left_cliff" unique_id=522606969]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189.4978, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=1325995210]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=569339095]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=1693997810]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=1486009233]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=1325605089]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=1901568733]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=585199903]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=1367422045]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D3" unique_id=884123482]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D4" type="Node3D" parent="left_cliff" unique_id=830145808]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 323.49725, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=418474747]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=1424732947]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=925760735]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=325530263]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=352898426]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=2060056931]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=1495638188]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=1880607679]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=386574397]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D4" unique_id=192615761]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D11" type="Node3D" parent="left_cliff" unique_id=850301485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.4978, -3.921135, -35.52172)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=2058764169]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=520439829]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=1673389300]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=802843384]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=1071182539]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=2019387003]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=1339685418]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=675620523]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D11" unique_id=2041609198]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D12" type="Node3D" parent="left_cliff" unique_id=1655407845]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 226.49725, -3.921135, -121.35426)
+
+[node name="SmRock7" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=1959175696]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=1212845272]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=464568658]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=1798730231]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=136626342]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=235479940]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=1805688743]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=562560623]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=407614291]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="left_cliff/Node3D12" unique_id=760056870]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="right_cliff2" type="Node3D" parent="." unique_id=270010695]
+transform = Transform3D(-0.9999987, 0, 0.0016113195, 0, 1, 0, -0.0016113195, 0, -0.9999987, 0, 0, 13.471802)
+
+[node name="Node3D" type="Node3D" parent="right_cliff2" unique_id=1499477872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=1286338537]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=572117895]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=1329508518]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=1689305526]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=1566259741]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=1623057579]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=699374331]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=1294302657]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D" unique_id=2140948266]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D2" type="Node3D" parent="right_cliff2" unique_id=601220901]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 133.99947, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=925568371]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=874443955]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=1877809804]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=369438055]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=1629494293]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=235177664]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=75500845]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=1556719396]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=1510768183]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D2" unique_id=939156135]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D9" type="Node3D" parent="right_cliff2" unique_id=771472753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -71, 18.463573, -43)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=57504525]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=370039779]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=1455126685]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=622180652]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=29090462]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=106038582]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=1361205536]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=899397223]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D9" unique_id=77461555]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D10" type="Node3D" parent="right_cliff2" unique_id=1295515675]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 62.999466, 18.463573, -128.83255)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=324515584]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=373145056]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=638670799]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=2119330394]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=380942810]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=1498426087]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=99480300]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=2015518561]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=1626786533]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D10" unique_id=1029548830]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D5" type="Node3D" parent="right_cliff2" unique_id=840418722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -167.1886, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=275865220]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=398522999]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=1036396276]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=1043886780]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=176007705]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=83371200]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=343928072]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=1902123122]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D5" unique_id=1789947097]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D6" type="Node3D" parent="right_cliff2" unique_id=722896309]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, -33.189133, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=643188586]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=1024067167]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=1424051268]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=901871683]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=432293728]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=175159014]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=392000263]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=184739318]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=151581898]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D6" unique_id=1946878371]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D7" type="Node3D" parent="right_cliff2" unique_id=1038647886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -318.80426, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=126824901]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1520559143]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1670487684]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1308353385]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1286875554]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=171449506]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1359916412]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1969430215]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D7" unique_id=1240495323]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D8" type="Node3D" parent="right_cliff2" unique_id=1607573063]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, -184.80478, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=1997300249]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=1612591164]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=58139562]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=579435620]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=999751223]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=53514760]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=1505521242]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=780600343]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=667420334]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D8" unique_id=27028123]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D3" type="Node3D" parent="right_cliff2" unique_id=6125809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 189.4978, 2.1206398, 0)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=1071167844]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=429737015]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=75044308]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=303833541]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=430297969]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=1615111003]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=2101533320]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=1344063344]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D3" unique_id=1383421758]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D4" type="Node3D" parent="right_cliff2" unique_id=577328622]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 323.49725, 2.1206398, -85.83254)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=83591653]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=912631589]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=939820511]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=1279979665]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=1807159069]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=1208677194]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=369463471]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=1249376235]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=2093619473]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D4" unique_id=152167273]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="Node3D11" type="Node3D" parent="right_cliff2" unique_id=1244641555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.4978, -3.921135, -35.52172)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1941010558]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1580884701]
+transform = Transform3D(3, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.408575, 8.054028, -47.100147)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=407407852]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1045183092]
+transform = Transform3D(4, 0, 0, 0, -0.04757405, 3.999717, 0, -3.999717, -0.04757405, 2.1884708, 16.913898, -57.311123)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1764331571]
+transform = Transform3D(-0.0013707618, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707618, 58.103264, 7.209934, -46.799503)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=766370631]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.314035, 25.309387, -51.082844)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1699204913]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.627937, 15.514626, -53.298077)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1638476182]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -15.685464, 25.70725, -46.421227)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D11" unique_id=1945085835]
+transform = Transform3D(7.8296027, 0, 0, 0, 0.16245365, 6.35365, 0, -6.8874927, 0.14986181, 24.842728, 1.6613445, -68.19373)
+mesh = ExtResource("7_dv75v")
+
+[node name="Node3D12" type="Node3D" parent="right_cliff2" unique_id=836592135]
+transform = Transform3D(-0.9999574, 0, 0.009234385, 0, 1, 0, -0.009234385, 0, -0.9999574, 226.49725, -3.921135, -121.35426)
+
+[node name="SmRock7" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=758098351]
+transform = Transform3D(3, 0, 0, 0, -0.03642256, 2.9997787, 0, -2.9997787, -0.03642256, -25.096302, 4.932171, -33.734673)
+mesh = ExtResource("7_dv75v")
+
+[node name="SmRock6" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=611899390]
+transform = Transform3D(3.0000002, 0, 0, 0, 1.1685019, 2.7630785, 0, -2.7630785, 1.1685019, -7.4085693, 1.5626469, -47.100155)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock8" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=822278551]
+transform = Transform3D(3, 0, 0, 0, -0.09469356, 2.998505, 0, -2.998505, -0.09469356, 26.010666, 2.8347836, -41.089046)
+mesh = ExtResource("9_bn472")
+
+[node name="SmRock5" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=810082042]
+transform = Transform3D(4, -3.7252903e-09, 0, 0, -0.04757405, 3.999717, 0, -3.9997172, -0.047574054, 2.37706, 16.913898, -36.88914)
+mesh = ExtResource("10_3xk6l")
+
+[node name="SmRock4" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=734728608]
+transform = Transform3D(-0.0013707634, 0, 3.4999998, 0, 3.5, 0, -3.4999998, 0, -0.0013707634, 58.103264, 4.8342953, -46.799507)
+mesh = ExtResource("11_ko4od")
+
+[node name="SmRock3" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=2108972970]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 21.436615, 25.309387, -37.808907)
+mesh = ExtResource("12_y60ib")
+
+[node name="SmRock2" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=1410206150]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 58.817047, 15.514626, -30.936195)
+mesh = ExtResource("13_xp3in")
+
+[node name="SmRock1" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=1020705158]
+transform = Transform3D(6.0000033, 0, 7.450581e-09, 0, 6, 0, -7.450581e-09, 0, 6.0000033, -10.105408, 25.706873, -34.315865)
+mesh = ExtResource("14_lltfd")
+
+[node name="SmRock10" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=86354597]
+transform = Transform3D(-5.7090216, 0.17678389, 4.0467033, 4.0502224, 0.15812084, 5.707075, 0.052721553, 6.9959807, -0.23124707, 29.339745, 11.835632, -17.180069)
+mesh = ExtResource("8_x05cw")
+
+[node name="SmRock9" type="MeshInstance3D" parent="right_cliff2/Node3D12" unique_id=28087255]
+transform = Transform3D(4.6495714, -0.15772417, -1.8321048, -1.8383794, -0.515013, -4.621161, -0.042937763, 4.970909, -0.5369095, 65.52389, 38.571274, -1.9749069)
+mesh = ExtResource("10_3xk6l")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=331075655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 23.450619, 0)
+light_energy = 16.0
+omni_range = 102.247925
+
+[node name="Chull" type="MeshInstance3D" parent="." unique_id=704830360]
+transform = Transform3D(0.2, 0, 0, 0, -0.00036214254, -0.19999968, 0, 0.19999968, -0.00036214254, -40.174004, 3.2391062, -20.526487)
+mesh = ExtResource("17_3xk6l")
+surface_material_override/0 = SubResource("StandardMaterial3D_ko4od")
+
+[node name="Chull2" type="MeshInstance3D" parent="." unique_id=1981773007]
+transform = Transform3D(0.044990208, 0, -0.19487402, 0, 0.2, 0, 0.19487402, 0, 0.044990208, -20.416317, 3.1105328, -14.14228)
+mesh = ExtResource("18_ko4od")
+surface_material_override/0 = SubResource("StandardMaterial3D_y5f5u")
+
+[node name="tent" type="Node3D" parent="." unique_id=326927509]
+
+[node name="Tent04" type="MeshInstance3D" parent="tent" unique_id=1979997423]
+transform = Transform3D(-1.9345355, 0, 0.5075158, 0, 2, 0, -0.5075158, 0, -1.9345355, 1.495688, 6.7515726, -14.20847)
+mesh = ExtResource("19_xp3in")
+
+[node name="Chest01" type="MeshInstance3D" parent="tent" unique_id=937945110]
+transform = Transform3D(1.4862896, -1.3382612, -5.8497257e-08, 0, -8.742278e-08, 2, -1.3382612, -1.4862896, -6.4967786e-08, -1.9917188, 3.530003, -17.399986)
+mesh = ExtResource("20_lltfd")
+
+[node name="Flooring01" type="MeshInstance3D" parent="tent" unique_id=1885220537]
+transform = Transform3D(0.6818072, 2.921496, 1.2770265e-07, 0, -1.3113416e-07, 3, 2.921496, -0.6818072, -2.9802738e-08, 3.7096505, 3.5224624, -15.618932)
+mesh = ExtResource("21_abhao")
+
+[node name="Pouch01" type="MeshInstance3D" parent="tent" unique_id=465522397]
+transform = Transform3D(3, 0, 0, 0, -1.3933209, 2.6568134, 0, -2.6568134, -1.3933209, -3.2473714, 4.0439034, -16.565134)
+mesh = ExtResource("27_jo34v")
+
+[node name="Pouch02" type="MeshInstance3D" parent="tent" unique_id=1815042452]
+transform = Transform3D(2.2965655, -0.83447355, -1.7405295, 0.956913, -1.8571347, 2.1529906, -1.6763369, -2.2033396, -1.1555042, -2.9234543, 4.0439034, -16.236738)
+mesh = ExtResource("27_jo34v")
+
+[node name="Props01" type="MeshInstance3D" parent="tent" unique_id=1200198337]
+transform = Transform3D(1.5880859, -0.92324555, -0.7909491, -0.08384879, -1.381281, 1.4439641, -1.212828, -1.1134092, -1.1355027, -2.747859, 4.3951297, -18.213148)
+mesh = ExtResource("23_vi1nc")
+
+[node name="Chest02" type="MeshInstance3D" parent="tent" unique_id=348959619]
+transform = Transform3D(-2.999599, 0.049047828, 2.1439455e-09, -4.0725518e-15, -1.3113414e-07, 3, 0.049047828, 2.999599, 1.3111664e-07, -8.681849, 2.9512124, 34.157288)
+mesh = ExtResource("28_v08nl")
+
+[node name="tent2" type="Node3D" parent="." unique_id=2037351517]
+transform = Transform3D(-0.6364781, 0, 0.77129495, 0, 1, 0, -0.77129495, 0, -0.6364781, -15.748745, 0, 6.244381)
+
+[node name="Tent04" type="MeshInstance3D" parent="tent2" unique_id=1124499633]
+transform = Transform3D(-1.9345355, 0, 0.5075158, 0, 2, 0, -0.5075158, 0, -1.9345355, 1.495688, 6.7515726, -14.20847)
+mesh = ExtResource("19_xp3in")
+
+[node name="Chest01" type="MeshInstance3D" parent="tent2" unique_id=203694453]
+transform = Transform3D(1.4862896, -1.3382612, -5.8497253e-08, 0, -8.742278e-08, 2, -1.3382612, -1.4862896, -6.4967786e-08, -0.7743416, 3.530003, -17.138008)
+mesh = ExtResource("20_lltfd")
+
+[node name="Flooring01" type="MeshInstance3D" parent="tent2" unique_id=969553259]
+transform = Transform3D(1.8961256, -2.3248024, -1.01620365e-07, -7.439341e-15, -1.3113416e-07, 2.9999998, -2.3248024, -1.8961256, -8.28823e-08, 3.709652, 3.5224624, -15.618932)
+mesh = ExtResource("21_abhao")
+
+[node name="Pouch01" type="MeshInstance3D" parent="tent2" unique_id=1277713136]
+transform = Transform3D(3, 0, 0, 0, -1.3933209, 2.6568134, 0, -2.6568134, -1.3933209, -3.2473714, 4.0439034, -16.565134)
+mesh = ExtResource("27_jo34v")
+
+[node name="Pouch02" type="MeshInstance3D" parent="tent2" unique_id=1855065656]
+transform = Transform3D(2.2965655, -0.83447355, -1.7405295, 0.956913, -1.8571347, 2.1529906, -1.6763369, -2.2033396, -1.1555042, -2.9234543, 4.0439034, -16.236738)
+mesh = ExtResource("27_jo34v")
+
+[node name="Props01" type="MeshInstance3D" parent="tent2" unique_id=1196737021]
+transform = Transform3D(1.5880858, -0.92324555, -0.7909491, -0.08384879, -1.381281, 1.4439641, -1.2128279, -1.1134092, -1.1355027, -1.781353, 3.982265, -18.005157)
+mesh = ExtResource("23_vi1nc")
+
+[node name="cart" type="Node3D" parent="." unique_id=170534060]
+
+[node name="BigCart" type="MeshInstance3D" parent="cart" unique_id=431160499]
+transform = Transform3D(-1.2828991, 1.5343305, 6.706772e-08, 0, -8.742278e-08, 2, 1.5343305, 1.2828991, 5.60773e-08, -22.319143, 3.128972, -7.2383986)
+mesh = ExtResource("22_aoxts")
+
+[node name="Box01" type="MeshInstance3D" parent="cart" unique_id=818515794]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, -22.476622, 4.433533, -8.059017)
+mesh = ExtResource("23_88f7f")
+
+[node name="Box02" type="MeshInstance3D" parent="cart" unique_id=546797309]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -23.351152, 4.438015, -6.986786)
+mesh = ExtResource("24_r3nqf")
+
+[node name="Box03" type="MeshInstance3D" parent="cart" unique_id=513665269]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -21.174686, 4.374199, -7.2889447)
+mesh = ExtResource("25_ibygg")
+
+[node name="BoxCap" type="MeshInstance3D" parent="cart" unique_id=685435890]
+transform = Transform3D(0.8870108, -0.4617486, -2.0183672e-08, 0, -4.371139e-08, 1, -0.4617486, -0.8870108, -3.8772473e-08, -21.17243, 5.172049, -7.144506)
+mesh = ExtResource("26_03cxp")
+
+[node name="Pouch01" type="MeshInstance3D" parent="cart" unique_id=1890780038]
+transform = Transform3D(3, 0, 0, 0, 0.801715, 2.8908913, 0, -2.8908913, 0.801715, -22.509796, 4.888031, -6.624822)
+mesh = ExtResource("27_jo34v")
+
+[node name="Chest02" type="MeshInstance3D" parent="cart" unique_id=728684282]
+transform = Transform3D(-0.040394444, -0.99918383, -4.3675712e-08, 0, -4.371139e-08, 1, -0.99918383, 0.040394444, 1.7656973e-09, -21.662775, 4.4094768, -6.034732)
+mesh = ExtResource("20_lltfd")
+
+[node name="Chest03" type="MeshInstance3D" parent="cart" unique_id=1296089860]
+transform = Transform3D(0.8857888, 0.46408862, 2.0285958e-08, 0, -4.371139e-08, 1, 0.46408862, -0.8857888, -3.8719058e-08, -20.04414, 4.3794117, -6.681217)
+mesh = ExtResource("28_v08nl")
+
+[node name="Barrel01" type="MeshInstance3D" parent="cart" unique_id=259505035]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.738424, 4.6506433, -5.910934)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="cart" unique_id=1990058963]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.095903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel03" type="MeshInstance3D" parent="cart" unique_id=1160338362]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.852903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="cart2" type="Node3D" parent="." unique_id=1982667807]
+transform = Transform3D(-0.57372445, 0, 0.8190485, 0, 1, 0, -0.8190485, 0, -0.57372445, -36.054054, 0, -25.625092)
+
+[node name="BigCart" type="MeshInstance3D" parent="cart2" unique_id=1172126317]
+transform = Transform3D(-1.2828991, 1.5343305, 6.706772e-08, 0, -8.742278e-08, 2, 1.5343305, 1.2828991, 5.60773e-08, -22.319143, 3.128972, -7.2383986)
+mesh = ExtResource("22_aoxts")
+
+[node name="Box01" type="MeshInstance3D" parent="cart2" unique_id=589813493]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, -22.476622, 4.433533, -8.059017)
+mesh = ExtResource("23_88f7f")
+
+[node name="Box02" type="MeshInstance3D" parent="cart2" unique_id=394346762]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -23.351152, 4.438015, -6.986786)
+mesh = ExtResource("24_r3nqf")
+
+[node name="Box03" type="MeshInstance3D" parent="cart2" unique_id=1943543009]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -21.174686, 4.374199, -7.2889447)
+mesh = ExtResource("25_ibygg")
+
+[node name="BoxCap" type="MeshInstance3D" parent="cart2" unique_id=1921458492]
+transform = Transform3D(0.8870108, -0.4617486, -2.0183672e-08, 0, -4.371139e-08, 1, -0.4617486, -0.8870108, -3.8772473e-08, -21.17243, 5.172049, -7.144506)
+mesh = ExtResource("26_03cxp")
+
+[node name="Pouch01" type="MeshInstance3D" parent="cart2" unique_id=523875437]
+transform = Transform3D(3, 0, 0, 0, 0.801715, 2.8908913, 0, -2.8908913, 0.801715, -22.509796, 4.888031, -6.624822)
+mesh = ExtResource("27_jo34v")
+
+[node name="Chest02" type="MeshInstance3D" parent="cart2" unique_id=1515883010]
+transform = Transform3D(-0.040394444, -0.99918383, -4.3675712e-08, 0, -4.371139e-08, 1, -0.99918383, 0.040394444, 1.7656973e-09, -21.662775, 4.4094768, -6.034732)
+mesh = ExtResource("20_lltfd")
+
+[node name="Chest03" type="MeshInstance3D" parent="cart2" unique_id=1226326528]
+transform = Transform3D(0.8857888, 0.46408862, 2.0285958e-08, 0, -4.371139e-08, 1, 0.46408862, -0.8857888, -3.8719058e-08, -20.04414, 4.3794117, -6.681217)
+mesh = ExtResource("28_v08nl")
+
+[node name="Barrel01" type="MeshInstance3D" parent="cart2" unique_id=1858254368]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.738424, 4.6506433, -5.910934)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="cart2" unique_id=207464087]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.095903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel03" type="MeshInstance3D" parent="cart2" unique_id=1911551429]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.852903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="cart4" type="Node3D" parent="." unique_id=1889281691]
+transform = Transform3D(0.46920338, 0, 0.88309026, 0, 1, 0, -0.88309026, 0, 0.46920338, 58.01886, 0, 6.871626)
+
+[node name="BigCart" type="MeshInstance3D" parent="cart4" unique_id=38964100]
+transform = Transform3D(-1.2828991, 1.5343305, 6.706772e-08, 0, -8.742278e-08, 2, 1.5343305, 1.2828991, 5.60773e-08, -22.319143, 3.128972, -7.2383986)
+mesh = ExtResource("22_aoxts")
+
+[node name="Box01" type="MeshInstance3D" parent="cart4" unique_id=1160286831]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, -22.476622, 4.433533, -8.059017)
+mesh = ExtResource("23_88f7f")
+
+[node name="Box02" type="MeshInstance3D" parent="cart4" unique_id=162801132]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -23.351152, 4.438015, -6.986786)
+mesh = ExtResource("24_r3nqf")
+
+[node name="Box03" type="MeshInstance3D" parent="cart4" unique_id=938447264]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -21.174686, 4.374199, -7.2889447)
+mesh = ExtResource("25_ibygg")
+
+[node name="BoxCap" type="MeshInstance3D" parent="cart4" unique_id=1411153215]
+transform = Transform3D(0.8870108, -0.4617486, -2.0183672e-08, 0, -4.371139e-08, 1, -0.4617486, -0.8870108, -3.8772473e-08, -21.17243, 5.172049, -7.144506)
+mesh = ExtResource("26_03cxp")
+
+[node name="Pouch01" type="MeshInstance3D" parent="cart4" unique_id=205254327]
+transform = Transform3D(3, 0, 0, 0, 0.801715, 2.8908913, 0, -2.8908913, 0.801715, -22.509796, 4.888031, -6.624822)
+mesh = ExtResource("27_jo34v")
+
+[node name="Chest02" type="MeshInstance3D" parent="cart4" unique_id=428011804]
+transform = Transform3D(-0.040394444, -0.99918383, -4.3675712e-08, 0, -4.371139e-08, 1, -0.99918383, 0.040394444, 1.7656973e-09, -21.662775, 4.4094768, -6.034732)
+mesh = ExtResource("20_lltfd")
+
+[node name="Chest03" type="MeshInstance3D" parent="cart4" unique_id=508543030]
+transform = Transform3D(0.8857888, 0.46408862, 2.0285958e-08, 0, -4.371139e-08, 1, 0.46408862, -0.8857888, -3.8719058e-08, -20.04414, 4.3794117, -6.681217)
+mesh = ExtResource("28_v08nl")
+
+[node name="Barrel01" type="MeshInstance3D" parent="cart4" unique_id=1673065992]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.738424, 4.6506433, -5.910934)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="cart4" unique_id=929588168]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.095903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel03" type="MeshInstance3D" parent="cart4" unique_id=1104317846]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.852903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="cart3" type="Node3D" parent="." unique_id=1650327652]
+transform = Transform3D(0.8890078, 0, -0.45789224, 0, 1, 0, 0.45789224, 0, 0.8890078, -24.704319, 0, 5.607029)
+
+[node name="BigCart" type="MeshInstance3D" parent="cart3" unique_id=237520404]
+transform = Transform3D(-1.2828991, 1.5343305, 6.706772e-08, 0, -8.742278e-08, 2, 1.5343305, 1.2828991, 5.60773e-08, -22.319143, 3.128972, -7.2383986)
+mesh = ExtResource("22_aoxts")
+
+[node name="Box01" type="MeshInstance3D" parent="cart3" unique_id=1831385521]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, -22.476622, 4.433533, -8.059017)
+mesh = ExtResource("23_88f7f")
+
+[node name="Box02" type="MeshInstance3D" parent="cart3" unique_id=310580398]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -23.351152, 4.438015, -6.986786)
+mesh = ExtResource("24_r3nqf")
+
+[node name="Box03" type="MeshInstance3D" parent="cart3" unique_id=1715774128]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -21.174686, 4.374199, -7.2889447)
+mesh = ExtResource("25_ibygg")
+
+[node name="BoxCap" type="MeshInstance3D" parent="cart3" unique_id=24325626]
+transform = Transform3D(0.8870108, -0.4617486, -2.0183672e-08, 0, -4.371139e-08, 1, -0.4617486, -0.8870108, -3.8772473e-08, -21.17243, 5.172049, -7.144506)
+mesh = ExtResource("26_03cxp")
+
+[node name="Pouch01" type="MeshInstance3D" parent="cart3" unique_id=1082049235]
+transform = Transform3D(3, 0, 0, 0, 0.801715, 2.8908913, 0, -2.8908913, 0.801715, -22.509796, 4.888031, -6.624822)
+mesh = ExtResource("27_jo34v")
+
+[node name="Chest02" type="MeshInstance3D" parent="cart3" unique_id=170092759]
+transform = Transform3D(-0.040394444, -0.99918383, -4.3675712e-08, 0, -4.371139e-08, 1, -0.99918383, 0.040394444, 1.7656973e-09, -21.662775, 4.4094768, -6.034732)
+mesh = ExtResource("20_lltfd")
+
+[node name="Chest03" type="MeshInstance3D" parent="cart3" unique_id=546313117]
+transform = Transform3D(0.8857888, 0.46408862, 2.0285958e-08, 0, -4.371139e-08, 1, 0.46408862, -0.8857888, -3.8719058e-08, -20.04414, 4.3794117, -6.681217)
+mesh = ExtResource("28_v08nl")
+
+[node name="Barrel01" type="MeshInstance3D" parent="cart3" unique_id=1429974357]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.738424, 4.6506433, -5.910934)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="cart3" unique_id=288475292]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.095903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel03" type="MeshInstance3D" parent="cart3" unique_id=2087914793]
+transform = Transform3D(1, 0, 0, 0, -0.0070394133, 0.9999752, 0, -0.9999752, -0.0070394133, -20.852903, 4.6506433, -5.387062)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Tent01" type="MeshInstance3D" parent="." unique_id=179083792]
+transform = Transform3D(0.64931893, 2.928888, 1.2802576e-07, 0, -1.3113416e-07, 3, 2.928888, -0.64931893, -2.8382633e-08, 17.638168, 3.4176316, -10.220425)
+mesh = ExtResource("30_03cxp")
+
+[node name="Flooring02" type="MeshInstance3D" parent="Tent01" unique_id=1940444151]
+transform = Transform3D(-0.41419446, -0.76886535, -3.3608174e-08, 0.76886535, -0.41419446, -5.6279625e-08, 3.3608174e-08, -5.6279625e-08, 0.87333333, 0.13398623, -0.64370155, 0.013158202)
+mesh = ExtResource("21_abhao")
+
+[node name="Tent03" type="MeshInstance3D" parent="." unique_id=1381306852]
+transform = Transform3D(-2.9654272, 0.45413756, 1.9850996e-08, 1.1037452e-14, -1.3113413e-07, 3, 0.45413756, 2.9654272, 1.2962292e-07, 10.657812, 3.4176316, 35.016)
+mesh = ExtResource("30_03cxp")
+
+[node name="Flooring02" type="MeshInstance3D" parent="Tent03" unique_id=77200071]
+transform = Transform3D(0.057767466, -0.87142074, -3.8091024e-08, 0.87142074, 0.057767466, -3.5649517e-08, 3.809101e-08, -3.5649528e-08, 0.87333333, 0.133986, -0.6437025, 0.013158202)
+mesh = ExtResource("21_abhao")
+
+[node name="Tent04" type="MeshInstance3D" parent="." unique_id=1008283511]
+transform = Transform3D(-2.3067274, -1.918074, -8.384166e-08, 1.2354366e-14, -1.3113413e-07, 3, -1.918074, 2.3067274, 1.00830256e-07, -0.5457983, 3.4176316, 35.016)
+mesh = ExtResource("30_03cxp")
+
+[node name="Flooring02" type="MeshInstance3D" parent="Tent04" unique_id=302089994]
+transform = Transform3D(0.6372989, -0.5971277, -2.6101288e-08, 0.5971277, 0.6372989, -1.0317388e-08, 2.610128e-08, -1.0317416e-08, 0.87333345, 0.133986, -0.6437025, 0.013158202)
+mesh = ExtResource("21_abhao")
+
+[node name="Tent02" type="MeshInstance3D" parent="." unique_id=1629081268]
+transform = Transform3D(1.6886559, 1.0716536, 4.6843468e-08, 0, -8.742278e-08, 2, 1.0716536, -1.6886559, -7.381349e-08, 29.126263, 3.2638988, -1.0402737)
+mesh = ExtResource("31_jo34v")
+
+[node name="Flooring03" type="MeshInstance3D" parent="Tent02" unique_id=1172093548]
+transform = Transform3D(-1.2772379, 0.29114065, 1.2726163e-08, -0.29114065, -1.2772379, -1.1309176e-07, -1.27261615e-08, -1.1309176e-07, 1.3099998, 0.22377396, 0.16481209, 0.1993177)
+mesh = ExtResource("21_abhao")
+
+[node name="Tent05" type="MeshInstance3D" parent="." unique_id=1317820611]
+transform = Transform3D(-1.9675136, -0.35901415, -1.5692997e-08, -7.109466e-15, -8.7422784e-08, 2, -0.35901415, 1.9675136, 8.600274e-08, -15.751394, 2.7881517, 30.932724)
+mesh = ExtResource("31_jo34v")
+
+[node name="Flooring03" type="MeshInstance3D" parent="Tent05" unique_id=2046794606]
+transform = Transform3D(-1.2772379, 0.29114065, 1.2726163e-08, -0.29114065, -1.2772379, -1.1309176e-07, -1.27261615e-08, -1.1309176e-07, 1.3099998, 0.22377396, 0.16481209, 0.1993177)
+mesh = ExtResource("21_abhao")
+
+[node name="Fire01" type="MeshInstance3D" parent="." unique_id=1324186030]
+transform = Transform3D(4, 0, 0, 0, -1.7484555e-07, 8, 0, -4, -3.496911e-07, 6.106694, 3.00073, -3.1908073)
+mesh = ExtResource("32_v08nl")
+
+[node name="BrokenBarrel01" type="MeshInstance3D" parent="." unique_id=1918038265]
+transform = Transform3D(3, 0, 0, 0, -1.3113416e-07, 3, 0, -3, -1.3113416e-07, -12.485759, 3.1859293, -17.107204)
+mesh = ExtResource("33_6rfhi")
+
+[node name="Pillar01" type="MeshInstance3D" parent="." unique_id=1058814350]
+transform = Transform3D(1.4323273, 2.635989, 1.1522273e-07, 0, -1.3113416e-07, 3, 2.635989, -1.4323273, -6.260901e-08, -12.731707, 3.6014376, -10.784021)
+mesh = ExtResource("34_jltle")
+
+[node name="Barrel01" type="MeshInstance3D" parent="." unique_id=1571100210]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, -9.497473, 3.4054766, -18.520351)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="Barrel01" unique_id=531985017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7392907, 0, 0)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel04" type="MeshInstance3D" parent="Barrel01" unique_id=1568479776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2999446, -0.6271229, 0)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel03" type="MeshInstance3D" parent="Barrel01" unique_id=1538360875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34591198, -0.5301466, -0.0318048)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="." unique_id=405101954]
+transform = Transform3D(-1.1476841, 1.637932, 7.159628e-08, 0, -8.742278e-08, 2, 1.637932, 1.1476841, 5.0166864e-08, 32.725105, 3.4054766, 27.587017)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel02" type="MeshInstance3D" parent="Barrel02" unique_id=33484764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7392907, 0, 0)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel04" type="MeshInstance3D" parent="Barrel02" unique_id=247909182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2999446, -0.6271229, 0)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel06" type="MeshInstance3D" parent="Barrel02" unique_id=1958135273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1095867, 0.05536461, 0)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel05" type="MeshInstance3D" parent="Barrel02" unique_id=191454472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7518101, -0.6271229, 0)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel03" type="MeshInstance3D" parent="Barrel02" unique_id=88299386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34591198, -0.5301466, -0.0318048)
+mesh = ExtResource("29_6rfhi")
+
+[node name="props" type="Node3D" parent="." unique_id=213451470]
+
+[node name="Floor01" type="MeshInstance3D" parent="props" unique_id=1051522557]
+transform = Transform3D(0.396769, -2.9732797, -0.04670816, 0, -0.047122106, 2.99963, -2.9736466, -0.39672005, -0.0062321965, 11.941053, 3.642271, -18.02076)
+mesh = ExtResource("35_v08nl")
+
+[node name="Box01" type="MeshInstance3D" parent="props" unique_id=959235039]
+transform = Transform3D(2.6610324, -1.3852458, -6.055102e-08, 0, -1.3113416e-07, 3, -1.3852458, -2.6610324, -1.1631742e-07, 10.702466, 3.683332, -19.605291)
+mesh = ExtResource("23_88f7f")
+
+[node name="Box02" type="MeshInstance3D" parent="props" unique_id=1033871974]
+transform = Transform3D(-0.30942073, -1.9759197, -8.637019e-08, 0, -8.742278e-08, 2, -1.9759197, 0.30942073, 1.352521e-08, 13.0809145, 3.6956863, -18.864466)
+mesh = ExtResource("24_r3nqf")
+
+[node name="Box03" type="MeshInstance3D" parent="props" unique_id=479868961]
+transform = Transform3D(1.5652163, 1.2450293, 5.442196e-08, 0, -8.742278e-08, 2, 1.2450293, -1.5652163, -6.8417776e-08, 11.64277, 3.7078986, -17.659664)
+mesh = ExtResource("25_ibygg")
+
+[node name="Box04" type="MeshInstance3D" parent="props" unique_id=1507644257]
+transform = Transform3D(-0.7189578, -1.2012908, -5.251009e-08, 0, -6.119594e-08, 1.4, -1.2012908, 0.7189578, 3.1426644e-08, 13.753691, 3.672103, -16.709276)
+mesh = ExtResource("25_ibygg")
+
+[node name="BoxCap" type="MeshInstance3D" parent="props" unique_id=183477660]
+transform = Transform3D(1.1741388, -0.7624947, -3.33297e-08, 0, -6.119594e-08, 1.4, -0.7624947, -1.1741388, -5.1323234e-08, 13.8146, 4.6623406, -16.703493)
+mesh = ExtResource("26_03cxp")
+
+[node name="Bottle01" type="MeshInstance3D" parent="props" unique_id=1190704475]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.955253, 3.8451123, -20.44443)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle07" type="MeshInstance3D" parent="props" unique_id=456390955]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.411104, 3.8451123, -19.865168)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle11" type="MeshInstance3D" parent="props" unique_id=1442067450]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.761333, 3.8451123, -19.178772)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle14" type="MeshInstance3D" parent="props" unique_id=1146447398]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.8710785, 3.8451123, -17.85005)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle12" type="MeshInstance3D" parent="props" unique_id=704696745]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.338988, 3.8451123, -19.454548)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle08" type="MeshInstance3D" parent="props" unique_id=1844756304]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.120461, 3.8451123, -19.473228)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle04" type="MeshInstance3D" parent="props" unique_id=467142545]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.5787115, 3.8451123, -20.222486)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle05" type="MeshInstance3D" parent="props" unique_id=996385667]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.054859, 3.8451123, -20.053556)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle06" type="MeshInstance3D" parent="props" unique_id=807677211]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 9.769155, 3.8451123, -19.731262)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle02" type="MeshInstance3D" parent="props" unique_id=1958379810]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.587527, 3.7679815, -18.233292)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Bottle15" type="MeshInstance3D" parent="props" unique_id=66110079]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.587527, 3.7679815, -17.23102)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Bottle09" type="MeshInstance3D" parent="props" unique_id=1099586381]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.724586, 3.7679815, -19.635672)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Bottle03" type="MeshInstance3D" parent="props" unique_id=1585317932]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, 11.211209, 3.8225112, -19.891212)
+mesh = ExtResource("39_6y355")
+
+[node name="Bottle10" type="MeshInstance3D" parent="props" unique_id=398106681]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, 10.235768, 3.8225112, -19.001684)
+mesh = ExtResource("39_6y355")
+
+[node name="Bottle13" type="MeshInstance3D" parent="props" unique_id=2019234240]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, 11.317499, 3.8225112, -17.755596)
+mesh = ExtResource("39_6y355")
+
+[node name="props2" type="Node3D" parent="." unique_id=1798866059]
+transform = Transform3D(0.16503064, 0, 0.9862884, 0, 1, 0, -0.9862884, 0, 0.16503064, 43.443306, 0, 48.118195)
+
+[node name="Floor01" type="MeshInstance3D" parent="props2" unique_id=693216297]
+transform = Transform3D(0.396769, -2.9732797, -0.04670816, 0, -0.047122106, 2.99963, -2.9736466, -0.39672005, -0.0062321965, 11.941053, 3.642271, -18.02076)
+mesh = ExtResource("35_v08nl")
+
+[node name="Box01" type="MeshInstance3D" parent="props2" unique_id=1204507806]
+transform = Transform3D(2.6610324, -1.3852458, -6.055102e-08, 0, -1.3113416e-07, 3, -1.3852458, -2.6610324, -1.1631742e-07, 10.702466, 3.683332, -19.605291)
+mesh = ExtResource("23_88f7f")
+
+[node name="Box02" type="MeshInstance3D" parent="props2" unique_id=237125538]
+transform = Transform3D(-0.30942073, -1.9759197, -8.637019e-08, 0, -8.742278e-08, 2, -1.9759197, 0.30942073, 1.352521e-08, 13.0809145, 3.6956863, -18.864466)
+mesh = ExtResource("24_r3nqf")
+
+[node name="Box03" type="MeshInstance3D" parent="props2" unique_id=1767047502]
+transform = Transform3D(1.5652163, 1.2450293, 5.442196e-08, 0, -8.742278e-08, 2, 1.2450293, -1.5652163, -6.8417776e-08, 11.64277, 3.7078986, -17.659664)
+mesh = ExtResource("25_ibygg")
+
+[node name="Box04" type="MeshInstance3D" parent="props2" unique_id=671696711]
+transform = Transform3D(-0.7189578, -1.2012908, -5.251009e-08, 0, -6.119594e-08, 1.4, -1.2012908, 0.7189578, 3.1426644e-08, 13.753691, 3.672103, -16.709276)
+mesh = ExtResource("25_ibygg")
+
+[node name="BoxCap" type="MeshInstance3D" parent="props2" unique_id=1577900602]
+transform = Transform3D(1.1741388, -0.7624947, -3.33297e-08, 0, -6.119594e-08, 1.4, -0.7624947, -1.1741388, -5.1323234e-08, 13.8146, 4.6623406, -16.703493)
+mesh = ExtResource("26_03cxp")
+
+[node name="Bottle01" type="MeshInstance3D" parent="props2" unique_id=1618743941]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.955253, 3.8451123, -20.44443)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle07" type="MeshInstance3D" parent="props2" unique_id=129305556]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.411104, 3.8451123, -19.865168)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle11" type="MeshInstance3D" parent="props2" unique_id=1830148450]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.761333, 3.8451123, -19.178772)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle14" type="MeshInstance3D" parent="props2" unique_id=876068296]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.8710785, 3.8451123, -17.85005)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle12" type="MeshInstance3D" parent="props2" unique_id=1521213959]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.338988, 3.8451123, -19.454548)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle08" type="MeshInstance3D" parent="props2" unique_id=1209442338]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.120461, 3.8451123, -19.473228)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle04" type="MeshInstance3D" parent="props2" unique_id=508054092]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.5787115, 3.8451123, -20.222486)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle05" type="MeshInstance3D" parent="props2" unique_id=1169054338]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.054859, 3.8451123, -20.053556)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle06" type="MeshInstance3D" parent="props2" unique_id=53706912]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 9.769155, 3.8451123, -19.731262)
+mesh = ExtResource("37_jwcru")
+
+[node name="Bottle02" type="MeshInstance3D" parent="props2" unique_id=1982616475]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.587527, 3.7679815, -18.233292)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Bottle15" type="MeshInstance3D" parent="props2" unique_id=221507791]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 11.587527, 3.7679815, -17.23102)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Bottle09" type="MeshInstance3D" parent="props2" unique_id=225567343]
+transform = Transform3D(2, 0, 0, 0, -8.742278e-08, 2, 0, -2, -8.742278e-08, 10.724586, 3.7679815, -19.635672)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Bottle03" type="MeshInstance3D" parent="props2" unique_id=1053840314]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, 11.211209, 3.8225112, -19.891212)
+mesh = ExtResource("39_6y355")
+
+[node name="Bottle10" type="MeshInstance3D" parent="props2" unique_id=291721860]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, 10.235768, 3.8225112, -19.001684)
+mesh = ExtResource("39_6y355")
+
+[node name="Bottle13" type="MeshInstance3D" parent="props2" unique_id=1604483430]
+transform = Transform3D(0.9848471, -1.7407113, -7.608891e-08, 0, -8.742278e-08, 2, -1.7407113, -0.9848471, -4.3049035e-08, 11.317499, 3.8225112, -17.755596)
+mesh = ExtResource("39_6y355")
+
+[node name="props_arms" type="Node3D" parent="." unique_id=8965518]
+
+[node name="Torus01" type="MeshInstance3D" parent="props_arms" unique_id=1027272447]
+transform = Transform3D(2.707257, 2.9446151, 1.2871321e-07, 0, -1.7484555e-07, 4, 2.9446151, -2.707257, -1.18337965e-07, 25.86666, 3.3501105, -8.619173)
+mesh = ExtResource("36_6rfhi")
+
+[node name="Sword15" type="MeshInstance3D" parent="props_arms" unique_id=2118791566]
+transform = Transform3D(1.8574463, 2.228831, 0.7630241, -0.4884896, -0.5861601, 2.9013436, 2.3046196, -1.9206064, -8.3952365e-08, 26.352335, 4.320747, -7.498373)
+mesh = ExtResource("40_8tsav")
+
+[node name="Sword14" type="MeshInstance3D" parent="props_arms" unique_id=214280704]
+transform = Transform3D(3.9808471, -7.686822e-09, 0.39096808, -0.39096808, -1.5691084e-07, 3.9808471, 7.686822e-09, -4, -1.5691084e-07, 24.48425, 4.5319247, -9.473838)
+mesh = ExtResource("41_5w867")
+
+[node name="Sword16" type="MeshInstance3D" parent="props_arms" unique_id=1372261525]
+transform = Transform3D(-1.707552, -3.613341, -0.16742699, -0.3903317, -1.706194e-08, 3.9809096, -3.596096, 1.7157406, -0.35260037, 25.92665, 4.5319247, -8.281631)
+mesh = ExtResource("41_5w867")
+
+[node name="Sword13" type="MeshInstance3D" parent="props_arms" unique_id=1976012751]
+transform = Transform3D(4.029558, 1.3323529, 0.22360818, -0.088948354, -0.44026634, 4.226199, 1.3480551, -4.0116715, -0.3895454, 24.949436, 4.518311, -8.9706955)
+mesh = ExtResource("42_723gd")
+
+[node name="Sword10" type="MeshInstance3D" parent="props_arms" unique_id=1852582848]
+transform = Transform3D(-3.9469066, -0.398869, 0.51267266, 0.46952468, 0.4297025, 3.9490373, -0.44886145, 3.9567993, -0.37717918, 24.97917, 3.9661498, -8.549664)
+mesh = ExtResource("43_3d6ex")
+
+[node name="Sword11" type="MeshInstance3D" parent="props_arms" unique_id=700178182]
+transform = Transform3D(3.9758482, -1.9184869e-08, 0.4388986, -0.4388986, -1.7378984e-07, 3.9758482, 0, -4, -1.7484555e-07, 25.867249, 4.296962, -7.9076657)
+mesh = ExtResource("44_6o3py")
+
+[node name="Shield02" type="MeshInstance3D" parent="props_arms" unique_id=526138557]
+transform = Transform3D(3, 0, 0, 0, -1.6558847, 2.5016088, 0, -2.5016088, -1.6558847, 27.764723, 4.6508856, -6.762532)
+mesh = ExtResource("45_vi1nc")
+
+[node name="props_arms2" type="Node3D" parent="." unique_id=1551569725]
+transform = Transform3D(-0.99741805, 0, -0.07181379, 0, 1, 0, 0.07181379, 0, -0.99741805, 1.7707863, 0, 19.6303)
+
+[node name="Torus01" type="MeshInstance3D" parent="props_arms2" unique_id=1444979243]
+transform = Transform3D(2.707257, 2.9446151, 1.2871321e-07, 0, -1.7484555e-07, 4, 2.9446151, -2.707257, -1.18337965e-07, 25.86666, 3.3501105, -8.619173)
+mesh = ExtResource("36_6rfhi")
+
+[node name="Sword15" type="MeshInstance3D" parent="props_arms2" unique_id=1764272701]
+transform = Transform3D(1.8574463, 2.228831, 0.7630241, -0.4884896, -0.5861601, 2.9013436, 2.3046196, -1.9206064, -8.3952365e-08, 26.352335, 4.320747, -7.498373)
+mesh = ExtResource("40_8tsav")
+
+[node name="Sword14" type="MeshInstance3D" parent="props_arms2" unique_id=1321361468]
+transform = Transform3D(3.9808471, -7.686822e-09, 0.39096808, -0.39096808, -1.5691084e-07, 3.9808471, 7.686822e-09, -4, -1.5691084e-07, 24.48425, 4.5319247, -9.473838)
+mesh = ExtResource("41_5w867")
+
+[node name="Sword16" type="MeshInstance3D" parent="props_arms2" unique_id=1585927236]
+transform = Transform3D(-1.707552, -3.613341, -0.16742699, -0.3903317, -1.706194e-08, 3.9809096, -3.596096, 1.7157406, -0.35260037, 25.92665, 4.5319247, -8.281631)
+mesh = ExtResource("41_5w867")
+
+[node name="Sword13" type="MeshInstance3D" parent="props_arms2" unique_id=796565728]
+transform = Transform3D(4.029558, 1.3323529, 0.22360818, -0.088948354, -0.44026634, 4.226199, 1.3480551, -4.0116715, -0.3895454, 24.949436, 4.518311, -8.9706955)
+mesh = ExtResource("42_723gd")
+
+[node name="Sword10" type="MeshInstance3D" parent="props_arms2" unique_id=890135877]
+transform = Transform3D(-3.9469066, -0.398869, 0.51267266, 0.46952468, 0.4297025, 3.9490373, -0.44886145, 3.9567993, -0.37717918, 24.97917, 3.9661498, -8.549664)
+mesh = ExtResource("43_3d6ex")
+
+[node name="Sword11" type="MeshInstance3D" parent="props_arms2" unique_id=1835001059]
+transform = Transform3D(3.9758482, -1.9184869e-08, 0.4388986, -0.4388986, -1.7378984e-07, 3.9758482, 0, -4, -1.7484555e-07, 25.867249, 4.296962, -7.9076657)
+mesh = ExtResource("44_6o3py")
+
+[node name="Shield02" type="MeshInstance3D" parent="props_arms2" unique_id=307420822]
+transform = Transform3D(3, 0, 0, 0, -1.6558847, 2.5016088, 0, -2.5016088, -1.6558847, 27.764723, 4.6508856, -6.762532)
+mesh = ExtResource("45_vi1nc")
+
+[node name="cart_small" type="Node3D" parent="." unique_id=917757263]
+
+[node name="Cart" type="MeshInstance3D" parent="cart_small" unique_id=1438631651]
+transform = Transform3D(1.9806787, 0.27732974, 1.2122468e-08, 0, -8.742278e-08, 2, 0.27732974, -1.9806787, -8.657821e-08, 33.022453, 3.3697653, 2.6008062)
+mesh = ExtResource("46_723gd")
+
+[node name="Barrel05" type="MeshInstance3D" parent="cart_small" unique_id=246028324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.65126, 4.8415313, 1.3805408)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel07" type="MeshInstance3D" parent="cart_small" unique_id=243013320]
+transform = Transform3D(0.33617902, 0, -0.9417981, 0, 1, 0, 0.9417981, 0, 0.33617902, 33.68714, 4.8415313, 2.5913463)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel06" type="MeshInstance3D" parent="cart_small" unique_id=1888174551]
+transform = Transform3D(0.87766826, 0, -0.4792686, 0, 1, 0, 0.4792686, 0, 0.87766826, 32.926796, 4.8153377, 1.3805408)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Box01" type="MeshInstance3D" parent="cart_small" unique_id=1036529137]
+transform = Transform3D(1, 0, 0, 0, 0.14197049, 0.9898709, 0, -0.9898709, 0.14197049, 32.43223, 4.6270366, 2.8628323)
+mesh = ExtResource("23_88f7f")
+
+[node name="Plate01" type="MeshInstance3D" parent="cart_small" unique_id=951350114]
+transform = Transform3D(1.5, 0, 0, 0, -6.556708e-08, 1.5, 0, -1.5, -6.556708e-08, 32.543934, 4.6717343, 2.753834)
+mesh = ExtResource("47_3d6ex")
+
+[node name="Bottle02" type="MeshInstance3D" parent="cart_small" unique_id=821094944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.23997, 4.718911, 2.7722054)
+mesh = ExtResource("38_ppmsx")
+
+[node name="cart_small2" type="Node3D" parent="." unique_id=492471143]
+transform = Transform3D(0.41363245, 0, -0.9104439, 0, 1, 0, 0.9104439, 0, 0.41363245, -37.4589, 0, -7.6502457)
+
+[node name="Cart" type="MeshInstance3D" parent="cart_small2" unique_id=106480705]
+transform = Transform3D(1.9806787, 0.27732974, 1.2122468e-08, 0, -8.742278e-08, 2, 0.27732974, -1.9806787, -8.657821e-08, 33.022453, 3.3697653, 2.6008062)
+mesh = ExtResource("46_723gd")
+
+[node name="Barrel05" type="MeshInstance3D" parent="cart_small2" unique_id=1950331177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.65126, 4.8415313, 1.3805408)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel07" type="MeshInstance3D" parent="cart_small2" unique_id=2139312601]
+transform = Transform3D(0.33617902, 0, -0.9417981, 0, 1, 0, 0.9417981, 0, 0.33617902, 33.68714, 4.8415313, 2.5913463)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Barrel06" type="MeshInstance3D" parent="cart_small2" unique_id=1260678603]
+transform = Transform3D(0.87766826, 0, -0.4792686, 0, 1, 0, 0.4792686, 0, 0.87766826, 32.926796, 4.8153377, 1.3805408)
+mesh = ExtResource("29_6rfhi")
+
+[node name="Box01" type="MeshInstance3D" parent="cart_small2" unique_id=176436338]
+transform = Transform3D(1, 0, 0, 0, 0.14197049, 0.9898709, 0, -0.9898709, 0.14197049, 32.43223, 4.6270366, 2.8628323)
+mesh = ExtResource("23_88f7f")
+
+[node name="Plate01" type="MeshInstance3D" parent="cart_small2" unique_id=410001973]
+transform = Transform3D(1.5, 0, 0, 0, -6.556708e-08, 1.5, 0, -1.5, -6.556708e-08, 32.543934, 4.6717343, 2.753834)
+mesh = ExtResource("47_3d6ex")
+
+[node name="Bottle02" type="MeshInstance3D" parent="cart_small2" unique_id=298358622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.23997, 4.718911, 2.7722054)
+mesh = ExtResource("38_ppmsx")
+
+[node name="Props04" type="MeshInstance3D" parent="." unique_id=638103836]
+transform = Transform3D(1.5275369, 1.2909807, 5.6430558e-08, 0, -8.742278e-08, 2, 1.2909807, -1.5275369, -6.677076e-08, 6.750146, 3.4280357, -8.529977)
+mesh = ExtResource("49_gglvv")
+
+[node name="Props03" type="MeshInstance3D" parent="." unique_id=1974839117]
+transform = Transform3D(1.0589107, 1.6966758, 7.416405e-08, 0, -8.742278e-08, 2, 1.6966758, -1.0589107, -4.628646e-08, 18.892868, 3.5730925, -19.659891)
+mesh = ExtResource("50_ujqk2")
+
+[node name="Props05" type="MeshInstance3D" parent="." unique_id=1206998449]
+transform = Transform3D(1.8249972, -0.81815994, -3.5762902e-08, 1.3525158e-14, -8.742276e-08, 2, -0.81815994, -1.8249972, -7.977315e-08, 18.892868, 3.5730925, 34.65821)
+mesh = ExtResource("50_ujqk2")
+
+[node name="Box03" type="MeshInstance3D" parent="." unique_id=102605381]
+transform = Transform3D(2.2521255, -1.9819007, -8.663162e-08, 0, -1.3113416e-07, 3, -1.9819007, -2.2521255, -9.844353e-08, -11.8385105, 3.01362, 34.6326)
+mesh = ExtResource("25_ibygg")
+
+[node name="Bottle01" type="MeshInstance3D" parent="." unique_id=337247408]
+transform = Transform3D(3, 0, 0, 0, -1.3113416e-07, 3, 0, -3, -1.3113416e-07, -11.954147, 3.167118, 35.504055)
+mesh = ExtResource("37_jwcru")
+
+[node name="Plate01" type="MeshInstance3D" parent="." unique_id=1355405616]
+transform = Transform3D(4, 0, 0, 0, -1.7484555e-07, 4, 0, -4, -1.7484555e-07, -11.471405, 3.3381047, 34.70537)
+mesh = ExtResource("47_3d6ex")
+
+[node name="Tent06" type="MeshInstance3D" parent="." unique_id=319234424]
+transform = Transform3D(0.83647686, 2.881025, 1.2593361e-07, 3.3522536e-16, -1.3113417e-07, 3, 2.881025, -0.83647686, -3.656357e-08, 40.269005, 3.5219154, 11.824184)
+mesh = ExtResource("51_gglvv")
+
+[node name="Fire02" type="MeshInstance3D" parent="." unique_id=392024757]
+transform = Transform3D(8, 0, 0, 0, -3.496911e-07, 12, 0, -8, -5.2453663e-07, 22.038183, 3.512936, 18.567335)
+mesh = ExtResource("52_ujqk2")
+
+[node name="Fire03" type="MeshInstance3D" parent="." unique_id=2018633474]
+transform = Transform3D(6, 0, 0, 0, -2.6226832e-07, 10, 0, -6, -4.371139e-07, -1.8286633, 2.7621822, 24.190588)
+mesh = ExtResource("32_v08nl")
+
+[node name="fireplace0" type="OmniLight3D" parent="." unique_id=1689341887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3594502, 3.8766346, 23.891214)
+light_color = Color(1, 0.3428738, 0.018512819, 1)
+light_energy = 50.0
+light_size = 1.0
+omni_range = 23.665907
+script = ExtResource("53_dtuvd")
+flicker_speed = 1.0
+
+[node name="fireplace1" type="OmniLight3D" parent="." unique_id=2017674147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.93261, 3.8766346, 18.574139)
+light_color = Color(1, 0.3428738, 0.018512819, 1)
+light_energy = 50.0
+light_size = 1.0
+omni_range = 22.258068
+script = ExtResource("53_dtuvd")
+flicker_speed = 1.0
+
+[node name="fireplace2" type="OmniLight3D" parent="." unique_id=1469835120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.240715, 3.8766346, -3.1623006)
+light_color = Color(1, 0.3428738, 0.018512819, 1)
+light_energy = 50.0
+light_size = 1.0
+omni_range = 31.105349
+script = ExtResource("53_dtuvd")
+flicker_speed = 1.0

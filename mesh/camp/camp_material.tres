@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dt2twqvunprm1"]
+
+[ext_resource type="Texture2D" uid="uid://bcw8lplcjg5ma" path="res://mesh/camp/Polygon_Camping_Texture.PNG" id="1_f8t8u"]
+
+[resource]
+albedo_texture = ExtResource("1_f8t8u")
+texture_filter = 0

@@ -11,8 +11,14 @@ config_version=5
 [application]
 
 config/name="CosmereTRPG"
+run/main_scene="uid://ifv5fy1kd41a"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+Net="*res://scripts/network_manager.gd"
+GameUI="*res://scenes/game_ui.tscn"
 
 [display]
 
